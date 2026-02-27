@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diş Teli - Diş Dünyası</title>
+  <meta name="description" content="Diş teli hakkında çocuklara özel bilgiler. Diş teli nedir, nasıl çalışır ve bakımı nasıl yapılır?">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 40 40" width="40" height="40">
+        <ellipse cx="20" cy="15" rx="14" ry="13" fill="#FFFFFF" stroke="#4FC3F7" stroke-width="2"/>
+        <path d="M12 25 Q10 38 13 38 Q15 35 16 28" fill="#FFFFFF" stroke="#4FC3F7" stroke-width="2"/>
+        <path d="M28 25 Q30 38 27 38 Q25 35 24 28" fill="#FFFFFF" stroke="#4FC3F7" stroke-width="2"/>
+        <circle cx="15" cy="12" r="2" fill="#5D4037"/>
+        <circle cx="25" cy="12" r="2" fill="#5D4037"/>
+        <path d="M15 18 Q20 23 25 18" stroke="#FF8A65" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </svg>
+      Diş Dünyası
+    </a>
+    <button class="hamburger" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="dis-yapisi.html">Diş Yapısı</a></li>
+      <li><a href="dis-teli.html" class="active">Diş Teli</a></li>
+      <li><a href="dolgu.html">Dolgu</a></li>
+      <li><a href="oyunlar.html">Oyunlar</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero orange">
+    <span class="page-hero-icon">😁</span>
+    <h1>Diş Teli</h1>
+    <p>Diş teli takmak çok havalı! Hadi birlikte öğrenelim.</p>
+  </section>
+
+  <!-- WHAT ARE BRACES -->
+  <section class="section">
+    <div class="content-card">
+      <h2>🤔 Diş Teli Nedir?</h2>
+      <p>Diş teli, dişlerini doğru pozisyona getirmek için kullanılan özel bir araçtır. Bazen dişlerimiz biraz çapraşık veya eğri olabilir. Diş teli, dişleri yavaşça hareket ettirerek düzgün bir şekilde sıralanmasını sağlar.</p>
+      <div class="info-box orange">
+        <p>💪 <strong>Diş teli taktırmak cesur ve harika bir şey!</strong> Dünyada milyonlarca çocuk ve yetişkin diş teli takıyor. Diş teli sayesinde güzel ve sağlıklı bir gülüşe sahip olacaksın!</p>
+      </div>
+    </div>
+
+    <!-- BEFORE-AFTER ANIMATION -->
+    <div class="content-card">
+      <h2>✨ Dişler Nasıl Düzeliyor?</h2>
+      <p style="margin-bottom: 20px;">Diş teli, dişleri yavaş yavaş doğru konumuna getirir. İşte sihirli dönüşüm:</p>
+      <div class="before-after">
+        <div class="before-after-box">
+          <div class="teeth-row" id="teeth-before">
+            <svg viewBox="0 0 200 60" width="200" height="60">
+              <rect x="5" y="10" width="25" height="40" rx="5" fill="white" stroke="#BDBDBD" stroke-width="2" transform="rotate(-15 17 30)"/>
+              <rect x="35" y="5" width="25" height="45" rx="5" fill="white" stroke="#BDBDBD" stroke-width="2" transform="rotate(10 47 27)"/>
+              <rect x="65" y="8" width="25" height="42" rx="5" fill="white" stroke="#BDBDBD" stroke-width="2" transform="rotate(-8 77 29)"/>
+              <rect x="95" y="3" width="25" height="47" rx="5" fill="white" stroke="#BDBDBD" stroke-width="2" transform="rotate(12 107 26)"/>
+              <rect x="125" y="10" width="25" height="40" rx="5" fill="white" stroke="#BDBDBD" stroke-width="2" transform="rotate(-10 137 30)"/>
+              <rect x="155" y="6" width="25" height="44" rx="5" fill="white" stroke="#BDBDBD" stroke-width="2" transform="rotate(8 167 28)"/>
+            </svg>
+          </div>
+          <span class="label">Önce</span>
+        </div>
+        <span class="arrow-animate">➡️</span>
+        <div class="before-after-box">
+          <div class="teeth-row">
+            <svg viewBox="0 0 200 60" width="200" height="60">
+              <rect x="10" y="8" width="25" height="42" rx="5" fill="white" stroke="#81C784" stroke-width="2"/>
+              <rect x="40" y="8" width="25" height="42" rx="5" fill="white" stroke="#81C784" stroke-width="2"/>
+              <rect x="70" y="8" width="25" height="42" rx="5" fill="white" stroke="#81C784" stroke-width="2"/>
+              <rect x="100" y="8" width="25" height="42" rx="5" fill="white" stroke="#81C784" stroke-width="2"/>
+              <rect x="130" y="8" width="25" height="42" rx="5" fill="white" stroke="#81C784" stroke-width="2"/>
+              <rect x="160" y="8" width="25" height="42" rx="5" fill="white" stroke="#81C784" stroke-width="2"/>
+              <!-- Braces wire -->
+              <line x1="10" y1="25" x2="185" y2="25" stroke="#4FC3F7" stroke-width="2"/>
+              <rect x="18" y="20" width="10" height="10" rx="2" fill="#E0E0E0" stroke="#BDBDBD" stroke-width="1"/>
+              <rect x="48" y="20" width="10" height="10" rx="2" fill="#E0E0E0" stroke="#BDBDBD" stroke-width="1"/>
+              <rect x="78" y="20" width="10" height="10" rx="2" fill="#E0E0E0" stroke="#BDBDBD" stroke-width="1"/>
+              <rect x="108" y="20" width="10" height="10" rx="2" fill="#E0E0E0" stroke="#BDBDBD" stroke-width="1"/>
+              <rect x="138" y="20" width="10" height="10" rx="2" fill="#E0E0E0" stroke="#BDBDBD" stroke-width="1"/>
+              <rect x="168" y="20" width="10" height="10" rx="2" fill="#E0E0E0" stroke="#BDBDBD" stroke-width="1"/>
+            </svg>
+          </div>
+          <span class="label">Sonra</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRACES JOURNEY -->
+  <section class="section">
+    <h2 class="section-title">Diş Teli <span>Yolculuğu</span></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div>
+          <h3>🏥 Doktora Gidiyoruz</h3>
+          <p>İlk olarak diş doktorun dişlerini inceleyecek ve röntgen çekecek. Hiç acımaz, merak etme!</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number orange">2</div>
+        <div>
+          <h3>🔧 Diş Teli Takılıyor</h3>
+          <p>Doktor, dişlerine küçük metal parçalar (braketler) yapıştırır ve aralarından ince bir tel geçirir. Bu işlem biraz uzun sürer ama ağrısızdır!</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number green">3</div>
+        <div>
+          <h3>📅 Her Ay Kontrol</h3>
+          <p>Her ay doktora gidip teli ayarlattırırsın. Bu kontroller çok kısa sürer ve dişlerinin ne kadar düzeldiğini görürsün!</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number pink">4</div>
+        <div>
+          <h3>⏰ Sabırlı Oluyoruz</h3>
+          <p>Diş teli genellikle 1-2 yıl kalır. Bu süre boyunca dişlerin yavaş yavaş güzelleşir. Sabır çok önemli!</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">5</div>
+        <div>
+          <h3>🎉 Diş Teli Çıkıyor!</h3>
+          <p>Dişlerin düzeldiğinde diş teli çıkarılır ve karşında harika bir gülümseme olur! Bu anı kutlamayı hak ediyorsun!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRACES TYPES -->
+  <section class="section">
+    <h2 class="section-title">Diş Teli <span>Türleri</span></h2>
+    <div class="tooth-types">
+      <div class="tooth-type-card">
+        <span class="icon">⚙️</span>
+        <h3>Metal Diş Teli</h3>
+        <p>En yaygın tür! Küçük metal braketler ve tel ile çalışır. İstersen renkli lastikler seçebilirsin - mor, mavi, yeşil ne istersen!</p>
+      </div>
+      <div class="tooth-type-card">
+        <span class="icon">🤍</span>
+        <h3>Seramik Diş Teli</h3>
+        <p>Diş renginde braketler kullanılır, bu yüzden pek fark edilmez. Metal tele göre daha görünmezdir.</p>
+      </div>
+      <div class="tooth-type-card">
+        <span class="icon">💎</span>
+        <h3>Şeffaf Plaklar</h3>
+        <p>Çıkarılabilir, şeffaf plastik kalıplar kullanılır. Yemek yerken çıkarılır ve neredeyse hiç görünmez!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <h2 class="section-title">Sıkça Sorulan <span>Sorular</span></h2>
+    <div class="accordion">
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>🤕 Diş teli acıyor mu?</span>
+          <span class="accordion-arrow">▼</span>
+        </div>
+        <div class="accordion-content">
+          <p>İlk birkaç gün hafif bir rahatsızlık hissedebilirsin, ama bu çabucak geçer! Doktorun sana yardımcı olacak ipuçları verecektir. Yumuşak yiyecekler yemek bu günlerde çok işe yarar.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>🍕 Ne yiyebilirim?</span>
+          <span class="accordion-arrow">▼</span>
+        </div>
+        <div class="accordion-content">
+          <p>Birçok şeyi yiyebilirsin! Ama yapışkan şekerler, sert kuruyemişler ve sakızdan uzak durmalısın. Meyve, sebze, makarna, çorba gibi yiyecekler harika seçeneklerdir!</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>🪥 Nasıl fırçalarım?</span>
+          <span class="accordion-arrow">▼</span>
+        </div>
+        <div class="accordion-content">
+          <p>Diş teli varken fırçalamak biraz daha özen gerektirir. Yumuşak bir fırça kullan, her braketi ayrı ayrı fırçala ve arada kalan yiyecekleri temizlemek için ara yüz fırçası kullanabilirsin!</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>⏳ Ne kadar sürer?</span>
+          <span class="accordion-arrow">▼</span>
+        </div>
+        <div class="accordion-content">
+          <p>Genellikle 1 ila 3 yıl arası sürer. Her kişide farklı olabilir. Düzenli kontrollere gitmek ve doktorunun söylediklerini yapmak bu süreyi kısaltabilir!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARE TIPS -->
+  <section class="section">
+    <div class="content-card" style="border-left: 5px solid var(--green);">
+      <h2>🌟 Diş Teli Bakım İpuçları</h2>
+      <ul class="checklist">
+        <li>
+          <span class="check-icon"></span>
+          Her yemekten sonra dişlerini fırçala
+        </li>
+        <li>
+          <span class="check-icon"></span>
+          Yumuşak kıllı diş fırçası kullan
+        </li>
+        <li>
+          <span class="check-icon"></span>
+          Yapışkan ve sert yiyeceklerden uzak dur
+        </li>
+        <li>
+          <span class="check-icon"></span>
+          Ara yüz fırçası ile braketlerin arasını temizle
+        </li>
+        <li>
+          <span class="check-icon"></span>
+          Her ay kontrol randevuna git
+        </li>
+        <li>
+          <span class="check-icon"></span>
+          Ağrın olursa doktoruna söyle
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- COURAGE SECTION -->
+  <section class="section">
+    <div class="content-card" style="text-align: center; background: linear-gradient(135deg, #FFF3E0, #FFF8E1);">
+      <h2>💪 Korkma, Cesur Ol!</h2>
+      <p style="font-size: 1.2rem; margin: 15px 0;">Diş teli takmak süper kahraman olmak gibidir! Bir süre sonra harika bir gülümsemeye sahip olacaksın.</p>
+      <div style="font-size: 3rem; margin: 20px 0;">😄🦸‍♀️🦸‍♂️⭐</div>
+      <p style="font-weight: 700; color: var(--secondary);">Unutma: Güzel gülüşler için biraz sabır gerekir!</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>🦷 Diş Dünyası - Çocuklar İçin Diş Sağlığı Eğitimi 🦷</p>
+    <p style="margin-top: 8px; font-size: 0.9rem; opacity: 0.8;">Sağlıklı dişler, mutlu gülüşler!</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

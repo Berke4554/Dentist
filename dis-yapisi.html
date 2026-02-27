@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diş Yapısı - Diş Dünyası</title>
+  <meta name="description" content="Dişlerin yapısını öğren! Mine, dentin, pulpa ve diş kökü hakkında eğlenceli bilgiler.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 40 40" width="40" height="40">
+        <ellipse cx="20" cy="15" rx="14" ry="13" fill="#FFFFFF" stroke="#4FC3F7" stroke-width="2"/>
+        <path d="M12 25 Q10 38 13 38 Q15 35 16 28" fill="#FFFFFF" stroke="#4FC3F7" stroke-width="2"/>
+        <path d="M28 25 Q30 38 27 38 Q25 35 24 28" fill="#FFFFFF" stroke="#4FC3F7" stroke-width="2"/>
+        <circle cx="15" cy="12" r="2" fill="#5D4037"/>
+        <circle cx="25" cy="12" r="2" fill="#5D4037"/>
+        <path d="M15 18 Q20 23 25 18" stroke="#FF8A65" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </svg>
+      Diş Dünyası
+    </a>
+    <button class="hamburger" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="dis-yapisi.html" class="active">Diş Yapısı</a></li>
+      <li><a href="dis-teli.html">Diş Teli</a></li>
+      <li><a href="dolgu.html">Dolgu</a></li>
+      <li><a href="oyunlar.html">Oyunlar</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero blue">
+    <span class="page-hero-icon">🔬</span>
+    <h1>Diş Yapısı</h1>
+    <p>Dişlerinin içinde neler var? Hadi birlikte keşfedelim!</p>
+  </section>
+
+  <!-- INTERACTIVE TOOTH DIAGRAM -->
+  <section class="section">
+    <h2 class="section-title">Dişinin <span>İçini</span> Keşfet</h2>
+    <p style="text-align: center; margin-bottom: 30px; color: var(--text-light);">Dişin katmanlarına tıklayarak bilgi öğren!</p>
+
+    <div class="tooth-diagram-container">
+      <div class="tooth-svg-wrapper">
+        <svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" id="tooth-diagram">
+          <!-- Gum line -->
+          <rect x="0" y="170" width="300" height="10" fill="#F48FB1" rx="5" opacity="0.5"/>
+
+          <!-- Root - Sement -->
+          <path class="tooth-layer" data-layer="sement"
+            d="M100 180 Q80 300 110 320 Q130 280 140 200 Z"
+            fill="#F5DEB3" stroke="#D4A574" stroke-width="2" opacity="0.9"/>
+          <path class="tooth-layer" data-layer="sement"
+            d="M200 180 Q220 300 190 320 Q170 280 160 200 Z"
+            fill="#F5DEB3" stroke="#D4A574" stroke-width="2" opacity="0.9"/>
+
+          <!-- Root canal (pulp in root) -->
+          <path d="M120 190 Q110 270 115 290" stroke="#EF5350" stroke-width="4" fill="none" opacity="0.7"/>
+          <path d="M180 190 Q190 270 185 290" stroke="#EF5350" stroke-width="4" fill="none" opacity="0.7"/>
+
+          <!-- Crown outline -->
+          <path d="M70 170 Q60 80 90 40 Q110 20 150 15 Q190 20 210 40 Q240 80 230 170 Z"
+            fill="none" stroke="#BDBDBD" stroke-width="1" opacity="0.3"/>
+
+          <!-- Enamel (Mine) -->
+          <path class="tooth-layer" data-layer="mine"
+            d="M70 170 Q60 80 90 40 Q110 20 150 15 Q190 20 210 40 Q240 80 230 170
+               L215 170 Q225 85 200 50 Q185 35 150 30 Q115 35 100 50 Q75 85 85 170 Z"
+            fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+
+          <!-- Dentin -->
+          <path class="tooth-layer" data-layer="dentin"
+            d="M85 170 Q75 85 100 50 Q115 35 150 30 Q185 35 200 50 Q225 85 215 170
+               L200 170 Q210 95 190 65 Q175 50 150 45 Q125 50 110 65 Q90 95 100 170 Z"
+            fill="#FFF9C4" stroke="#FDD835" stroke-width="1.5"/>
+
+          <!-- Pulpa -->
+          <path class="tooth-layer" data-layer="pulpa"
+            d="M100 170 Q90 95 110 65 Q125 50 150 45 Q175 50 190 65 Q210 95 200 170
+               L185 170 Q190 110 178 85 Q168 68 150 62 Q132 68 122 85 Q110 110 115 170 Z"
+            fill="#FFCDD2" stroke="#EF5350" stroke-width="1.5"/>
+
+          <!-- Pulp chamber (inner) -->
+          <path class="tooth-layer" data-layer="pulpa"
+            d="M115 170 Q110 110 122 85 Q132 68 150 62 Q168 68 178 85 Q190 110 185 170 Z"
+            fill="#EF9A9A" stroke="#EF5350" stroke-width="1"/>
+
+          <!-- Nerve lines in pulp -->
+          <line x1="150" y1="70" x2="150" y2="170" stroke="#EF5350" stroke-width="1.5" opacity="0.5"/>
+          <line x1="140" y1="90" x2="135" y2="160" stroke="#EF5350" stroke-width="1" opacity="0.4"/>
+          <line x1="160" y1="90" x2="165" y2="160" stroke="#EF5350" stroke-width="1" opacity="0.4"/>
+
+          <!-- Labels on hover -->
+          <text x="40" y="110" font-size="11" fill="#4FC3F7" font-weight="bold" opacity="0.7" class="layer-label" data-for="mine">Mine</text>
+          <text x="60" y="135" font-size="11" fill="#F9A825" font-weight="bold" opacity="0.7" class="layer-label" data-for="dentin">Dentin</text>
+          <text x="135" y="120" font-size="11" fill="#EF5350" font-weight="bold" opacity="0.7" class="layer-label" data-for="pulpa">Pulpa</text>
+          <text x="230" y="260" font-size="11" fill="#8D6E63" font-weight="bold" opacity="0.7" class="layer-label" data-for="sement">Sement</text>
+
+          <!-- Gum label -->
+          <text x="250" y="178" font-size="10" fill="#F06292" font-weight="bold" opacity="0.6">Diş Eti</text>
+        </svg>
+      </div>
+
+      <div class="tooth-info-panel" id="tooth-info-panel">
+        <div class="tooth-info-card visible" id="info-default">
+          <h3><span class="emoji">👆</span> Bir katmana tıkla!</h3>
+          <p>Dişin farklı katmanlarına tıklayarak her birinin ne işe yaradığını öğrenebilirsin.</p>
+        </div>
+
+        <div class="tooth-info-card" id="info-mine">
+          <h3 style="color: var(--primary);"><span class="emoji">💎</span> Mine (Enamel)</h3>
+          <p><strong>Dişinin zırhı!</strong> Mine, dişinin en dış katmanıdır ve vücudundaki en sert maddedir. Elmastan bile daha sert olduğunu biliyor muydun?</p>
+          <div class="info-box">
+            <p>🛡️ Mine, dişini sıcak, soğuk ve bakterilere karşı korur. Ama dikkat: bir kez zarar görürse kendini onaramaz! Bu yüzden dişlerini iyi fırçalamalısın.</p>
+          </div>
+        </div>
+
+        <div class="tooth-info-card" id="info-dentin">
+          <h3 style="color: var(--yellow-dark);"><span class="emoji">🏗️</span> Dentin</h3>
+          <p><strong>Dişinin güçlü iskeleti!</strong> Minenin hemen altında bulunan dentin, dişine şeklini ve dayanıklılığını verir.</p>
+          <div class="info-box yellow">
+            <p>🔬 Dentin, mineden biraz daha yumuşaktır ve sarımsı bir renktedir. İçinde minik tüpler vardır ve bu tüpler sayesinde dişin sıcak ve soğuğu hisseder.</p>
+          </div>
+        </div>
+
+        <div class="tooth-info-card" id="info-pulpa">
+          <h3 style="color: #EF5350;"><span class="emoji">❤️</span> Pulpa (Diş Özü)</h3>
+          <p><strong>Dişinin kalbi!</strong> Pulpa, dişinin en iç kısmında bulunan yumuşak dokudur. İçinde sinirler ve kan damarları bulunur.</p>
+          <div class="info-box pink">
+            <p>🩺 Dişin ağrıyorsa, sana bunu haber veren pulpadır! Pulpa aynı zamanda dişinin beslenmesini sağlar. Çok önemli bir görev değil mi?</p>
+          </div>
+        </div>
+
+        <div class="tooth-info-card" id="info-sement">
+          <h3 style="color: #8D6E63;"><span class="emoji">⚓</span> Sement</h3>
+          <p><strong>Dişinin çapası!</strong> Sement, diş kökünün üzerini kaplayan ince bir tabakadır. Dişinin çene kemiğine tutunmasını sağlar.</p>
+          <div class="info-box orange">
+            <p>🦴 Sement olmasa dişlerin yerinde duramazdı! Sement ve diş eti birlikte çalışarak dişlerinin sağlam durmasını sağlar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOTH TYPES -->
+  <section class="section">
+    <h2 class="section-title">Diş <span>Türleri</span></h2>
+    <div class="tooth-types">
+      <div class="tooth-type-card">
+        <span class="icon">🔪</span>
+        <h3>Kesici Dişler</h3>
+        <p>Ön taraftaki düz dişlerin! Yiyecekleri kesmek ve ısırmak için kullanılır. 8 tane kesici dişin var.</p>
+      </div>
+      <div class="tooth-type-card">
+        <span class="icon">🐺</span>
+        <h3>Köpek Dişleri</h3>
+        <p>Sivri ve güçlü dişlerin! Yiyecekleri yırtmak ve koparmak için kullanılır. 4 tane köpek dişin var.</p>
+      </div>
+      <div class="tooth-type-card">
+        <span class="icon">🔨</span>
+        <h3>Küçük Azı Dişleri</h3>
+        <p>Yiyecekleri ezmek ve öğütmek için kullanılır. Hem düz hem sivri yüzeyleri vardır. 8 tane küçük azı dişin var.</p>
+      </div>
+      <div class="tooth-type-card">
+        <span class="icon">⚙️</span>
+        <h3>Büyük Azı Dişleri</h3>
+        <p>En güçlü dişlerin! Yiyecekleri ince ince öğütür. Ağzının arkasında 12 tane büyük azı dişin bulunur.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DID YOU KNOW -->
+  <section class="section">
+    <div class="content-card" style="border-left: 5px solid var(--yellow);">
+      <h2>💡 Biliyor Muydun?</h2>
+      <ul>
+        <li>Süt dişlerin 6 aylıkken çıkmaya başlar ve toplamda 20 tane süt dişin olur!</li>
+        <li>Kalıcı dişlerin 6 yaşından itibaren çıkmaya başlar ve toplamda 32 tane olur!</li>
+        <li>Her dişin kendine özel bir şekli vardır, tıpkı parmak izlerin gibi!</li>
+        <li>Dişlerin vücudundaki en sert yapıdır ama kemik değildir!</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>🦷 Diş Dünyası - Çocuklar İçin Diş Sağlığı Eğitimi 🦷</p>
+    <p style="margin-top: 8px; font-size: 0.9rem; opacity: 0.8;">Sağlıklı dişler, mutlu gülüşler!</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/dis-yapisi.js"></script>
+</body>
+</html>

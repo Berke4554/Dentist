@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diş Dünyası - Çocuklar İçin Diş Sağlığı</title>
+  <meta name="description" content="Çocuklar için eğlenceli diş sağlığı eğitim sitesi. Diş yapısını öğren, diş teli ve dolgu hakkında bilgi edin, mini oyunlar oyna!">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 40 40" width="40" height="40">
+        <ellipse cx="20" cy="15" rx="14" ry="13" fill="#FFFFFF" stroke="#4FC3F7" stroke-width="2"/>
+        <path d="M12 25 Q10 38 13 38 Q15 35 16 28" fill="#FFFFFF" stroke="#4FC3F7" stroke-width="2"/>
+        <path d="M28 25 Q30 38 27 38 Q25 35 24 28" fill="#FFFFFF" stroke="#4FC3F7" stroke-width="2"/>
+        <circle cx="15" cy="12" r="2" fill="#5D4037"/>
+        <circle cx="25" cy="12" r="2" fill="#5D4037"/>
+        <path d="M15 18 Q20 23 25 18" stroke="#FF8A65" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </svg>
+      Diş Dünyası
+    </a>
+    <button class="hamburger" aria-label="Menü">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Ana Sayfa</a></li>
+      <li><a href="dis-yapisi.html">Diş Yapısı</a></li>
+      <li><a href="dis-teli.html">Diş Teli</a></li>
+      <li><a href="dolgu.html">Dolgu</a></li>
+      <li><a href="oyunlar.html">Oyunlar</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+
+    <div class="mascot">
+      <svg viewBox="0 0 180 220" xmlns="http://www.w3.org/2000/svg">
+        <!-- Tooth body -->
+        <ellipse cx="90" cy="75" rx="60" ry="55" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+        <!-- Left root -->
+        <path d="M50 110 Q40 180 55 185 Q65 170 70 130" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+        <!-- Right root -->
+        <path d="M130 110 Q140 180 125 185 Q115 170 110 130" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+        <!-- Sparkle -->
+        <circle cx="55" cy="45" r="6" fill="#FFD54F" opacity="0.8"/>
+        <circle cx="52" cy="42" r="2" fill="#FFFFFF"/>
+        <!-- Eyes -->
+        <ellipse cx="70" cy="65" rx="8" ry="9" fill="#5D4037"/>
+        <ellipse cx="110" cy="65" rx="8" ry="9" fill="#5D4037"/>
+        <circle cx="73" cy="62" r="3" fill="#FFFFFF"/>
+        <circle cx="113" cy="62" r="3" fill="#FFFFFF"/>
+        <!-- Cheeks -->
+        <circle cx="50" cy="85" r="10" fill="#F48FB1" opacity="0.3"/>
+        <circle cx="130" cy="85" r="10" fill="#F48FB1" opacity="0.3"/>
+        <!-- Smile -->
+        <path d="M68 90 Q90 115 112 90" stroke="#FF8A65" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <!-- Toothbrush in hand -->
+        <rect x="135" y="95" width="40" height="8" rx="4" fill="#4FC3F7" transform="rotate(-30 135 95)"/>
+        <rect x="165" y="78" width="15" height="12" rx="3" fill="#81C784" transform="rotate(-30 165 78)"/>
+      </svg>
+    </div>
+
+    <h1>Merhaba Küçük Dişçi!</h1>
+    <p>Dişlerini tanımaya ve korumayı öğrenmeye hazır mısın? Hadi birlikte keşfedelim!</p>
+  </section>
+
+  <!-- FUN FACT -->
+  <section style="text-align: center; padding: 25px 20px; background: var(--white);">
+    <div style="max-width: 700px; margin: 0 auto; display: flex; align-items: center; gap: 15px; justify-content: center; flex-wrap: wrap;">
+      <span style="font-size: 2rem;">💡</span>
+      <p id="fun-fact" style="font-weight: 700; color: var(--primary-dark); font-size: 1.1rem; transition: all 0.4s ease;">
+        Bir insanın ömrü boyunca 2 set dişi olur: süt dişleri ve kalıcı dişler!
+      </p>
+    </div>
+  </section>
+
+  <!-- NAVIGATION CARDS -->
+  <section class="section">
+    <h2 class="section-title">Ne <span>Öğrenmek</span> İstersin?</h2>
+    <div class="nav-cards">
+      <a href="dis-yapisi.html" class="nav-card">
+        <span class="nav-card-icon">🦷</span>
+        <h3>Diş Yapısı</h3>
+        <p>Dişlerinin içini keşfet! Mine, dentin ve pulpayı tanı.</p>
+      </a>
+      <a href="dis-teli.html" class="nav-card">
+        <span class="nav-card-icon">😁</span>
+        <h3>Diş Teli</h3>
+        <p>Diş teli nasıl çalışır? Merak ettiğin her şeyi öğren!</p>
+      </a>
+      <a href="dolgu.html" class="nav-card">
+        <span class="nav-card-icon">⭐</span>
+        <h3>Dolgu</h3>
+        <p>Dolgu nedir ve neden yapılır? Hiç korkmana gerek yok!</p>
+      </a>
+      <a href="oyunlar.html" class="nav-card">
+        <span class="nav-card-icon">🎮</span>
+        <h3>Oyunlar</h3>
+        <p>Eğlenceli mini oyunlar oyna ve diş uzmanı ol!</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>🦷 Diş Dünyası - Çocuklar İçin Diş Sağlığı Eğitimi 🦷</p>
+    <p style="margin-top: 8px; font-size: 0.9rem; opacity: 0.8;">Sağlıklı dişler, mutlu gülüşler!</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
